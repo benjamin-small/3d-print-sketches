@@ -1,0 +1,269 @@
+{
+  "spring": {
+    "stiffness_Nm_rad": 0.004466841906316593,
+    "effective_inertia_kg_m2": 1.058818125043475e-06,
+    "free_length_mm": 596.4491175197857,
+    "max_strain_at_20deg": 0.0006379635871459898,
+    "minimum_coil_gap_mm": 5.820015791666411,
+    "modulus_MPa": 1800.0,
+    "sag_mm_at_80pct_E": 2.0723199855198424,
+    "sag_mm": 1.657855988415875
+  },
+  "inertias": [
+    7.543742979331742e-05,
+    9.249050232623348e-06,
+    0.00010191662797037814
+  ],
+  "cases": {
+    "nominal": {
+      "parameters": {},
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.484442,
+      "max_contact_overlap_mm": 0.0294,
+      "max_lever_deg": 4.879,
+      "peak_balance_deg": [
+        9.05591,
+        9.68169
+      ],
+      "drop_mm": 377.21,
+      "max_down_accel": 0.233
+    },
+    "half_step": {
+      "parameters": {
+        "dt": 0.000125
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.484637,
+      "max_contact_overlap_mm": 0.0272,
+      "max_lever_deg": 4.879,
+      "peak_balance_deg": [
+        9.00947,
+        9.31458
+      ],
+      "drop_mm": 377.06,
+      "max_down_accel": 0.233
+    },
+    "lighter": {
+      "parameters": {
+        "grams": 10
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.48485,
+      "max_contact_overlap_mm": 0.0269,
+      "max_lever_deg": 4.84,
+      "peak_balance_deg": [
+        8.31859,
+        8.8892
+      ],
+      "drop_mm": 376.91,
+      "max_down_accel": 0.196
+    },
+    "heavier": {
+      "parameters": {
+        "grams": 14
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.48487,
+      "max_contact_overlap_mm": 0.0316,
+      "max_lever_deg": 4.945,
+      "peak_balance_deg": [
+        9.93746,
+        10.36067
+      ],
+      "drop_mm": 376.85,
+      "max_down_accel": 0.269
+    },
+    "higher_drag": {
+      "parameters": {
+        "loss": 6e-05
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 141,
+      "mean_s": 0.48811,
+      "max_contact_overlap_mm": 0.0282,
+      "max_lever_deg": 4.875,
+      "peak_balance_deg": [
+        7.56246,
+        8.10424
+      ],
+      "drop_mm": 374.33,
+      "max_down_accel": 0.249
+    },
+    "dry": {
+      "parameters": {
+        "mu": 0.25
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 139,
+      "mean_s": 0.49441,
+      "max_contact_overlap_mm": 0.0294,
+      "max_lever_deg": 4.605,
+      "peak_balance_deg": [
+        7.87757,
+        8.54078
+      ],
+      "drop_mm": 369.63,
+      "max_down_accel": 0.233
+    },
+    "soft": {
+      "parameters": {
+        "rate": 0.8
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 127,
+      "mean_s": 0.541136,
+      "max_contact_overlap_mm": 0.0292,
+      "max_lever_deg": 4.916,
+      "peak_balance_deg": [
+        9.74513,
+        10.46578
+      ],
+      "drop_mm": 338.62,
+      "max_down_accel": 0.233
+    },
+    "stiff": {
+      "parameters": {
+        "rate": 1.2
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 156,
+      "mean_s": 0.443034,
+      "max_contact_overlap_mm": 0.0295,
+      "max_lever_deg": 4.842,
+      "peak_balance_deg": [
+        8.65993,
+        9.22224
+      ],
+      "drop_mm": 412.56,
+      "max_down_accel": 0.233
+    },
+    "tight": {
+      "parameters": {
+        "gap": 0.12
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.484132,
+      "max_contact_overlap_mm": 0.0292,
+      "max_lever_deg": 4.667,
+      "peak_balance_deg": [
+        9.56048,
+        10.18867
+      ],
+      "drop_mm": 377.58,
+      "max_down_accel": 0.233
+    },
+    "loose": {
+      "parameters": {
+        "gap": 0.32
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 142,
+      "mean_s": 0.486451,
+      "max_contact_overlap_mm": 0.0287,
+      "max_lever_deg": 5.087,
+      "peak_balance_deg": [
+        8.55251,
+        9.09965
+      ],
+      "drop_mm": 376.78,
+      "max_down_accel": 0.233
+    },
+    "closer": {
+      "parameters": {
+        "delta": -0.15
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 140,
+      "mean_s": 0.491954,
+      "max_contact_overlap_mm": 0.0293,
+      "max_lever_deg": 4.9,
+      "peak_balance_deg": [
+        9.06185,
+        9.65619
+      ],
+      "drop_mm": 371.66,
+      "max_down_accel": 0.233
+    },
+    "farther": {
+      "parameters": {
+        "delta": 0.15
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 143,
+      "mean_s": 0.480703,
+      "max_contact_overlap_mm": 0.03,
+      "max_lever_deg": 4.848,
+      "peak_balance_deg": [
+        9.13522,
+        9.62431
+      ],
+      "drop_mm": 380.66,
+      "max_down_accel": 0.233
+    },
+    "variation": {
+      "parameters": {
+        "ecc": 0.1,
+        "seed": 64,
+        "dy": 0.12,
+        "orbit": 46.15,
+        "mu": 0.18,
+        "loss": 3e-05
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 140,
+      "mean_s": 0.49198,
+      "max_contact_overlap_mm": 0.0289,
+      "max_lever_deg": 4.851,
+      "peak_balance_deg": [
+        8.38361,
+        9.14495
+      ],
+      "drop_mm": 371.72,
+      "max_down_accel": 0.237
+    },
+    "variation2": {
+      "parameters": {
+        "ecc": 0.1,
+        "seed": 29,
+        "dy": -0.12,
+        "orbit": 46.35,
+        "mu": 0.1,
+        "rate": 1.1
+      },
+      "passed": true,
+      "ordered": true,
+      "intervals": 151,
+      "mean_s": 0.456252,
+      "max_contact_overlap_mm": 0.0294,
+      "max_lever_deg": 4.889,
+      "peak_balance_deg": [
+        9.24197,
+        9.7359
+      ],
+      "drop_mm": 401.87,
+      "max_down_accel": 0.233
+    }
+  },
+  "drive_off_peaks_deg": [
+    9.199,
+    0.02
+  ]
+}

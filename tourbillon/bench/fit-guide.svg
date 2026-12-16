@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1120" height="790" viewBox="0 0 1120 790">
+<title>Gravity bench v2, fit coupon and bearing heights in millimetres</title>
+<style>
+text{font:18px -apple-system,BlinkMacSystemFont,Arial,sans-serif;fill:#193545}
+.h{font:bold 32px Georgia,serif}.small{font:bold 15px monospace;letter-spacing:1px;fill:#167578}
+.white{fill:white;font-weight:bold}.row{font-size:16px}.cap{font:bold 17px Arial,sans-serif}
+</style>
+<rect width="1120" height="790" fill="#f7f6ef"/>
+<text x="54" y="48" class="small">TOURBILLON   /   GRAVITY BENCH    02                         ALL DIMENSIONS IN MILLIMETRES</text>
+<text x="54" y="98" class="h">Print the coupon first</text>
+<g transform="translate(315 278) scale(8 -8)" fill="#f7f6ef">
+<path d="M-32 -16H8.78V-7H13.22V-16H32V16H-32V8.5A2.5 2.5 0 0 0 -32 3.5Z" fill="#193545"/>
+<circle cx="-22" cy="6" r="5.01"/><circle cx="0" cy="6" r="5.06"/><circle cx="22" cy="6" r="5.11"/>
+<circle cx="-12" cy="6" r="1.35" fill="#f5ba55"/>
+<g fill="#82ded2"><circle cx="-22" cy="-7" r="1.99"/><circle cx="0" cy="-7" r="2.04"/><circle cx="22" cy="-7" r="2.09"/></g>
+<g fill="#ff9976"><circle cx="-16" cy="-7" r="1.5"/><circle cx="6" cy="-7" r="1.55"/><circle cx="28" cy="-7" r="1.6"/></g>
+</g>
+<g text-anchor="middle">
+<text class="small" x="139" y="138">SMALL</text><text class="small" x="315" y="138">MODEL</text><text class="small" x="491" y="138">LARGE</text>
+<text class="cap" x="139" y="237">10.02</text><text class="cap" x="315" y="237">10.12</text><text class="cap" x="491" y="237">10.22</text>
+<text class="white" x="139" y="384">3.98</text><text class="white" x="315" y="384">4.08</text><text class="white" x="491" y="384">4.18</text>
+<text class="white" x="187" y="306">3.00</text><text class="white" x="363" y="306">3.10</text><text class="white" x="539" y="306">3.20</text>
+</g>
+<text x="618" y="164" class="cap">Notch left, fork slot down</text>
+<text x="618" y="197" class="row">The middle column matches the printed parts.</text>
+<circle cx="631" cy="233" r="9" fill="none" stroke="#193545" stroke-width="2"/><text x="654" y="239">Bearing seats for 623 bearings</text>
+<circle cx="631" cy="268" r="9" fill="#82ded2"/><text x="654" y="274">4 mm steel pin holes</text>
+<circle cx="631" cy="303" r="9" fill="#ff9976"/><text x="654" y="309">3 mm stationary shaft holes</text>
+<circle cx="631" cy="338" r="9" fill="#f5ba55"/><text x="654" y="344">2.70 mm pilot for the M3 tapping test</text>
+<text x="618" y="387" class="row">Slide the 4 mm pin through the 4.44 mm slot.</text>
+<text x="618" y="409" class="row">It should travel freely without grabbing.</text>
+<path d="M54 450H1066" stroke="#a9bdbc"/>
+<text x="54" y="500" class="h">Bearing stack heights</text>
+<text x="54" y="534" class="row">Measure Z from the top of the plate. The shafts start flush with the underside at Z = −8.</text>
+<rect x="54" y="555" width="1012" height="43" fill="#dceae7"/>
+<g class="cap">
+<text x="70" y="582">Axis</text><text x="220" y="582">Shaft length</text><text x="393" y="582">Tube length</text><text x="564" y="582">Lower bearing Z</text><text x="756" y="582">Upper bearing Z</text><text x="947" y="582">Shaft top</text>
+</g>
+<text x="70" y="628">Wheel</text><text x="220" y="628">30</text><text x="393" y="628">3</text><text x="564" y="628">3 – 7</text><text x="756" y="628">17 – 21</text><text x="947" y="628">22</text>
+<text x="70" y="667">Lever</text><text x="220" y="667">48</text><text x="393" y="667">10</text><text x="564" y="667">30 – 34</text><text x="756" y="667">34 – 38</text><text x="947" y="667">40</text>
+<text x="70" y="706">Balance</text><text x="220" y="706">60</text><text x="393" y="706">20</text><text x="564" y="706">42 – 46</text><text x="756" y="706">46 – 50</text><text x="947" y="706">52</text>
+<text x="54" y="756" class="small">SUPPORT THE INNER RACE ONLY   /   LEAVE 0.4 MM AXIAL PLAY AT EACH KEEPER</text>
+</svg>

@@ -1,0 +1,54 @@
+{
+  "nominal": {
+    "verified_intervals": 125,
+    "mean_beat_s": 0.504516,
+    "min_beat_s": 0.49375,
+    "max_beat_s": 0.51825,
+    "peak_swing_deg": [
+      11.75572,
+      12.24882
+    ],
+    "max_overlap_mm": 0.02343,
+    "max_lever_deg": 5.68362
+  },
+  "half_step": {
+    "verified_intervals": 125,
+    "mean_beat_s": 0.503001,
+    "min_beat_s": 0.493375,
+    "max_beat_s": 0.512,
+    "peak_swing_deg": [
+      11.66284,
+      11.87983
+    ],
+    "max_overlap_mm": 0.02184,
+    "max_lever_deg": 5.53501
+  },
+  "less_drive": {
+    "verified_intervals": 129,
+    "mean_beat_s": 0.489562,
+    "min_beat_s": 0.48075,
+    "max_beat_s": 0.507,
+    "peak_swing_deg": [
+      10.90087,
+      11.37558
+    ],
+    "max_overlap_mm": 0.02073,
+    "max_lever_deg": 5.33112
+  },
+  "more_friction": {
+    "verified_intervals": 128,
+    "mean_beat_s": 0.491297,
+    "min_beat_s": 0.4805,
+    "max_beat_s": 0.51125,
+    "peak_swing_deg": [
+      11.36463,
+      11.84012
+    ],
+    "max_overlap_mm": 0.02399,
+    "max_lever_deg": 5.46634
+  },
+  "drive_removed_at_6s": {
+    "before_deg": 11.93618,
+    "final_deg": 0.23351
+  }
+}

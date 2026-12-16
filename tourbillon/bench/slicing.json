@@ -1,0 +1,76 @@
+{
+  "machine": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "filament": "Bambu PETG Basic @BBL X1C",
+  "process": "0.20mm Standard @BBL X1C",
+  "wall_loops": 4,
+  "plate": "Textured PEI Plate",
+  "outer_speed_mm_s": 50,
+  "support": false,
+  "brim": false,
+  "parts": {
+    "Balance": {
+      "grams": 46.7,
+      "seconds": 6162,
+      "layers": 75,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Barrel": {
+      "grams": 6.37,
+      "seconds": 1120,
+      "layers": 60,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Bed": {
+      "grams": 129.85,
+      "seconds": 12935,
+      "layers": 325,
+      "min_outer_wall_sections": 1,
+      "infill": "15%",
+      "warning": ""
+    },
+    "Coupon": {
+      "grams": 15.83,
+      "seconds": 2247,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "EscapeWheel": {
+      "grams": 27.52,
+      "seconds": 4406,
+      "layers": 30,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "PalletFork": {
+      "grams": 6.86,
+      "seconds": 1139,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Sheave": {
+      "grams": 1.65,
+      "seconds": 555,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Spring": {
+      "grams": 6.9,
+      "seconds": 1147,
+      "layers": 15,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    }
+  }
+}

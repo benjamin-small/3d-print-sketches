@@ -1,0 +1,166 @@
+{
+  "machine": "Bambu Lab X1 Carbon 0.4 nozzle",
+  "filament": "Bambu PETG Basic @BBL X1C",
+  "process": "0.20mm Standard @BBL X1C",
+  "wall_loops": 4,
+  "plate": "Textured PEI Plate",
+  "outer_speed_mm_s": 50,
+  "support": false,
+  "brim": false,
+  "parts": {
+    "Balance": {
+      "grams": 46.7,
+      "seconds": 6157,
+      "layers": 75,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Bank": {
+      "grams": 2.85,
+      "seconds": 846,
+      "layers": 55,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Coupon": {
+      "grams": 15.83,
+      "seconds": 2244,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "DriveCoupon": {
+      "grams": 14.29,
+      "seconds": 1941,
+      "layers": 30,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "DriveGear": {
+      "grams": 88.3,
+      "seconds": 14416,
+      "layers": 60,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "EscapePinion": {
+      "grams": 2.81,
+      "seconds": 1176,
+      "layers": 60,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "EscapeWheel": {
+      "grams": 27.52,
+      "seconds": 4413,
+      "layers": 30,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "HeadDeck": {
+      "grams": 142.92,
+      "seconds": 13877,
+      "layers": 325,
+      "min_outer_wall_sections": 1,
+      "infill": "15%",
+      "warning": ""
+    },
+    "LiftRing": {
+      "grams": 2.81,
+      "seconds": 386,
+      "layers": 10,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Mainspring": {
+      "min_continuous_outer_mm": 2579.1,
+      "grams": 54.33,
+      "seconds": 6771,
+      "layers": 50,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "MotorDeck": {
+      "grams": 112.62,
+      "seconds": 12444,
+      "layers": 280,
+      "min_outer_wall_sections": 1,
+      "infill": "15%",
+      "warning": ""
+    },
+    "PalletFork": {
+      "grams": 6.86,
+      "seconds": 1139,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Splice0": {
+      "grams": 9.76,
+      "seconds": 1071,
+      "layers": 25,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Splice1": {
+      "grams": 9.76,
+      "seconds": 1071,
+      "layers": 25,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Spring": {
+      "min_continuous_outer_mm": 1387.5,
+      "grams": 6.9,
+      "seconds": 1147,
+      "layers": 15,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Transfer": {
+      "grams": 73.58,
+      "seconds": 10496,
+      "layers": 50,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "TransferPinion": {
+      "grams": 1.9,
+      "seconds": 804,
+      "layers": 40,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "Winder": {
+      "grams": 19.46,
+      "seconds": 2625,
+      "layers": 105,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    },
+    "WindingHub": {
+      "grams": 26.35,
+      "seconds": 3293,
+      "layers": 110,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    }
+  }
+}

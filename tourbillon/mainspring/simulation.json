@@ -1,0 +1,664 @@
+{
+  "main": {
+    "modulus_MPa": 1800.0,
+    "max_strain": 0.002417469427517035,
+    "minimum_coil_gap_mm": 6.054086392660367,
+    "sag_mm_at_80pct_E": 8.764609938220437,
+    "free_length_mm": 909.3950560325168,
+    "effective_inertia_kg_m2": 8.844988381620387e-06,
+    "deg_mNm_mJ": [
+      [
+        0,
+        -0.0,
+        0.0
+      ],
+      [
+        2,
+        0.2469151,
+        0.0043097
+      ],
+      [
+        4,
+        0.4937662,
+        0.0172372
+      ],
+      [
+        6,
+        0.7405614,
+        0.0387804
+      ],
+      [
+        8,
+        0.9873092,
+        0.0689376
+      ],
+      [
+        10,
+        1.2340182,
+        0.1077071
+      ],
+      [
+        12,
+        1.480697,
+        0.1550879
+      ],
+      [
+        14,
+        1.7273543,
+        0.2110791
+      ],
+      [
+        16,
+        1.9739986,
+        0.2756799
+      ],
+      [
+        18,
+        2.2206388,
+        0.3488901
+      ],
+      [
+        20,
+        2.4672834,
+        0.4307098
+      ],
+      [
+        22,
+        2.7139412,
+        0.5211391
+      ],
+      [
+        24,
+        2.9606206,
+        0.6201788
+      ],
+      [
+        26,
+        3.2073301,
+        0.7278298
+      ],
+      [
+        28,
+        3.454078,
+        0.8440932
+      ],
+      [
+        30,
+        3.7008726,
+        0.9689705
+      ],
+      [
+        32,
+        3.9477218,
+        1.1024635
+      ],
+      [
+        34,
+        4.1946336,
+        1.2445742
+      ],
+      [
+        36,
+        4.4416155,
+        1.3953049
+      ],
+      [
+        38,
+        4.688675,
+        1.5546583
+      ],
+      [
+        40,
+        4.9358193,
+        1.7226372
+      ],
+      [
+        42,
+        5.1830553,
+        1.8992446
+      ],
+      [
+        44,
+        5.4303896,
+        2.0844839
+      ],
+      [
+        46,
+        5.6778286,
+        2.2783585
+      ],
+      [
+        48,
+        5.9253783,
+        2.4808724
+      ],
+      [
+        50,
+        6.1730444,
+        2.6920293
+      ],
+      [
+        52,
+        6.4208323,
+        2.9118336
+      ],
+      [
+        54,
+        6.6687469,
+        3.1402894
+      ],
+      [
+        56,
+        6.9167929,
+        3.3774015
+      ],
+      [
+        58,
+        7.1649745,
+        3.6231743
+      ],
+      [
+        60,
+        7.4132955,
+        3.8776127
+      ],
+      [
+        62,
+        7.6617594,
+        4.1407216
+      ],
+      [
+        64,
+        7.9103691,
+        4.4125061
+      ],
+      [
+        66,
+        8.1591273,
+        4.6929713
+      ],
+      [
+        68,
+        8.4080358,
+        4.9821224
+      ],
+      [
+        70,
+        8.6570966,
+        5.2799647
+      ],
+      [
+        72,
+        8.9063106,
+        5.5865035
+      ],
+      [
+        74,
+        9.1556786,
+        5.9017442
+      ],
+      [
+        76,
+        9.4052008,
+        6.2256922
+      ],
+      [
+        78,
+        9.6548769,
+        6.5583529
+      ],
+      [
+        80,
+        9.9047062,
+        6.8997316
+      ],
+      [
+        82,
+        10.1546874,
+        7.2498336
+      ],
+      [
+        84,
+        10.4048186,
+        7.6086642
+      ],
+      [
+        86,
+        10.6550975,
+        7.9762287
+      ],
+      [
+        88,
+        10.9055213,
+        8.3525321
+      ],
+      [
+        90,
+        11.1560867,
+        8.7375794
+      ],
+      [
+        92,
+        11.4067897,
+        9.1313754
+      ],
+      [
+        94,
+        11.6576259,
+        9.5339251
+      ],
+      [
+        96,
+        11.9085904,
+        9.9452328
+      ],
+      [
+        98,
+        12.1596777,
+        10.3653029
+      ],
+      [
+        100,
+        12.4108817,
+        10.7941398
+      ],
+      [
+        102,
+        12.6621959,
+        11.2317472
+      ],
+      [
+        104,
+        12.9136133,
+        11.678129
+      ],
+      [
+        106,
+        13.1651261,
+        12.1332886
+      ],
+      [
+        108,
+        13.4167263,
+        12.5972292
+      ],
+      [
+        110,
+        13.6684053,
+        13.0699537
+      ]
+    ]
+  },
+  "balance": {
+    "stiffness_Nm_rad": 0.004466841906316593,
+    "effective_inertia_kg_m2": 1.058818125043475e-06,
+    "free_length_mm": 596.4491175197857,
+    "max_strain_at_20deg": 0.0006379635871459898,
+    "minimum_coil_gap_mm": 5.820015791666411,
+    "modulus_MPa": 1800.0,
+    "sag_mm_at_80pct_E": 2.0723199855198424,
+    "sag_mm": 1.657855988415875
+  },
+  "cases": {
+    "nominal": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.51925,
+      "wind_left_deg": 40.066,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.923,
+      "max_overlap_mm": 0.0311,
+      "max_slack_mm": 0.0613,
+      "max_tension_N": 0.3453,
+      "released_mm": 83.948
+    },
+    "half_step": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "dt": 0.000125
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.522625,
+      "wind_left_deg": 40.069,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.923,
+      "max_overlap_mm": 0.0281,
+      "max_slack_mm": 0.0651,
+      "max_tension_N": 0.3454,
+      "released_mm": 83.933
+    },
+    "soft": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 0.8,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "rate": 0.8
+      },
+      "ordered": true,
+      "catches": 30,
+      "last_s": 15.70175,
+      "wind_left_deg": 47.055,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.921,
+      "max_overlap_mm": 0.0244,
+      "max_slack_mm": 0.0762,
+      "max_tension_N": 0.2869,
+      "released_mm": 74.123
+    },
+    "stiff": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1.2,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "rate": 1.2
+      },
+      "ordered": true,
+      "catches": 36,
+      "last_s": 15.69875,
+      "wind_left_deg": 35.909,
+      "peak_balance_deg": 10.998,
+      "peak_lever_deg": 5.231,
+      "max_overlap_mm": 0.0337,
+      "max_slack_mm": 0.0675,
+      "max_tension_N": 0.3888,
+      "released_mm": 89.754
+    },
+    "drag": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 6e-05,
+        "wind": 100
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.7045,
+      "wind_left_deg": 41.463,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.921,
+      "max_overlap_mm": 0.031,
+      "max_slack_mm": 0.0455,
+      "max_tension_N": 0.3465,
+      "released_mm": 81.982
+    },
+    "dry": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "mu": 0.25
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.82425,
+      "wind_left_deg": 41.739,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.614,
+      "max_overlap_mm": 0.0302,
+      "max_slack_mm": 0.0685,
+      "max_tension_N": 0.3501,
+      "released_mm": 81.625
+    },
+    "tight": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "gap": 0.12
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.566,
+      "wind_left_deg": 40.62,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.701,
+      "max_overlap_mm": 0.0266,
+      "max_slack_mm": 0.0752,
+      "max_tension_N": 0.3522,
+      "released_mm": 83.161
+    },
+    "loose": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "gap": 0.32
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.5645,
+      "wind_left_deg": 40.615,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 5.14,
+      "max_overlap_mm": 0.0314,
+      "max_slack_mm": 0.0764,
+      "max_tension_N": 0.3455,
+      "released_mm": 83.155
+    },
+    "closer": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "delta": -0.15
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.77725,
+      "wind_left_deg": 41.712,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 5.026,
+      "max_overlap_mm": 0.0278,
+      "max_slack_mm": 0.0627,
+      "max_tension_N": 0.3424,
+      "released_mm": 81.617
+    },
+    "farther": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "delta": 0.15
+      },
+      "ordered": true,
+      "catches": 34,
+      "last_s": 15.861,
+      "wind_left_deg": 39.964,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.89,
+      "max_overlap_mm": 0.0298,
+      "max_slack_mm": 0.069,
+      "max_tension_N": 0.3442,
+      "released_mm": 84.128
+    },
+    "line_soft": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 400,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.52425,
+      "wind_left_deg": 40.101,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.924,
+      "max_overlap_mm": 0.0304,
+      "max_slack_mm": 0.0,
+      "max_tension_N": 0.2616,
+      "released_mm": 84.029
+    },
+    "line_stiff": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 3000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100
+      },
+      "ordered": true,
+      "catches": 34,
+      "last_s": 15.9825,
+      "wind_left_deg": 39.946,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.929,
+      "max_overlap_mm": 0.0292,
+      "max_slack_mm": 0.1311,
+      "max_tension_N": 0.5131,
+      "released_mm": 84.151
+    },
+    "scatter": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 3e-05,
+        "wind": 100,
+        "ecc": 0.1,
+        "seed": 64,
+        "dy": 0.12,
+        "orbit": 46.15,
+        "mu": 0.18
+      },
+      "ordered": true,
+      "catches": 33,
+      "last_s": 15.809,
+      "wind_left_deg": 41.688,
+      "peak_balance_deg": 10.7,
+      "peak_lever_deg": 4.9,
+      "max_overlap_mm": 0.0263,
+      "max_slack_mm": 0.0816,
+      "max_tension_N": 0.3395,
+      "released_mm": 81.636
+    },
+    "scatter2": {
+      "passed": true,
+      "seconds": 16,
+      "options": {
+        "power": 1,
+        "line": 1000,
+        "line_damping": 0.45,
+        "loss": 2e-05,
+        "wind": 100,
+        "ecc": 0.1,
+        "seed": 29,
+        "dy": -0.12,
+        "orbit": 46.35,
+        "mu": 0.1,
+        "rate": 1.1
+      },
+      "ordered": true,
+      "catches": 35,
+      "last_s": 15.548,
+      "wind_left_deg": 36.541,
+      "peak_balance_deg": 10.861,
+      "peak_lever_deg": 5.205,
+      "max_overlap_mm": 0.0296,
+      "max_slack_mm": 0.0885,
+      "max_tension_N": 0.362,
+      "released_mm": 88.877
+    }
+  },
+  "inertias": [
+    7.506494259394974e-05,
+    9.249050232623348e-06,
+    0.00010191662797037814,
+    0.00020643989095534132
+  ],
+  "rundown": {
+    "seconds": 32,
+    "options": {
+      "power": 1,
+      "line": 1000,
+      "line_damping": 0.45,
+      "loss": 2e-05,
+      "wind": 100
+    },
+    "ordered": true,
+    "catches": 53,
+    "last_s": 25.95675,
+    "wind_left_deg": 5.151,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.923,
+    "max_overlap_mm": 0.0311,
+    "max_slack_mm": 0.1032,
+    "max_tension_N": 0.3453,
+    "released_mm": 132.83
+  },
+  "unpowered": {
+    "passed": false,
+    "seconds": 16,
+    "options": {
+      "power": 0,
+      "line": 1000,
+      "line_damping": 0.45,
+      "loss": 2e-05,
+      "wind": 100
+    },
+    "ordered": true,
+    "catches": 0,
+    "last_s": null,
+    "wind_left_deg": 100.0,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.6,
+    "max_overlap_mm": 0.0009,
+    "max_slack_mm": 0.0,
+    "max_tension_N": 0.0,
+    "released_mm": 0.0
+  }
+}

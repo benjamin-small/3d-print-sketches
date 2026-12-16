@@ -1,0 +1,73 @@
+{
+  "transfer": [
+    {
+      "distance": 105.6,
+      "contact_ratio": 1.6254,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 105.75,
+      "contact_ratio": 1.5133,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 105.89999999999999,
+      "contact_ratio": 1.4022,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "driver": [
+    {
+      "distance": 110.39999999999999,
+      "contact_ratio": 1.5859,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.55,
+      "contact_ratio": 1.4738,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.69999999999999,
+      "contact_ratio": 1.3626,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "sun": [
+    {
+      "distance": 71.85000000000001,
+      "contact_ratio": 1.5701,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 72.00000000000001,
+      "contact_ratio": 1.458,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 72.15,
+      "contact_ratio": 1.3473,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "inner_root_mm": 5.4869,
+  "outer_root_mm": 2.1518,
+  "vertical_mm": 16.4604,
+  "stop_clearance_mm": 3.7119,
+  "cage_to_coil_mm": 7.7408,
+  "arm_to_balance_mm": 23.8,
+  "pin_travel_mm": 14,
+  "disengaged_gap_mm": 6,
+  "engagement_mm": 8,
+  "clutch_positions": 9,
+  "pin_load_N": 44.62804076136178
+}

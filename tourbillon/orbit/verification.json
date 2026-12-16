@@ -1,0 +1,271 @@
+{
+  "revision": 5,
+  "unit": "mm",
+  "physical_print_tested": false,
+  "parts": {
+    "PalletFork": {
+      "size_mm": [
+        71.494,
+        56.029,
+        8.0
+      ],
+      "bed_mm2": 725.7,
+      "volume_mm3": 5805.34,
+      "faces": 3324,
+      "stl_sha256": "9e49bf6892e2e3f35293a428825ad5be91740b314086c22d937066bafbc2e3fb"
+    },
+    "Balance": {
+      "size_mm": [
+        119.996,
+        119.964,
+        15.0
+      ],
+      "bed_mm2": 4565.0,
+      "volume_mm3": 40408.65,
+      "faces": 5014,
+      "stl_sha256": "5aa4f9d5f48bb033e7f8ffe6393159550782bf10682e31d12665a71854938dbd"
+    },
+    "Spring": {
+      "size_mm": [
+        114.16,
+        84.32,
+        3.0
+      ],
+      "bed_mm2": 1837.3,
+      "volume_mm3": 5511.7,
+      "faces": 110534,
+      "stl_sha256": "d15e4b4bbe66dc7ee68b0a7c582b29127c23146f4ab7791133caf10a50429e47"
+    },
+    "HeadDeck": {
+      "size_mm": [
+        234.0,
+        174.0,
+        23.0
+      ],
+      "bed_mm2": 32708.3,
+      "volume_mm3": 270625.64,
+      "faces": 7646,
+      "stl_sha256": "766a2ac44ca0836b13f2a43f059a23a831c6b50069612153b1fe17a648eac175"
+    },
+    "MotorDeck": {
+      "size_mm": [
+        234.0,
+        237.3,
+        56.0
+      ],
+      "bed_mm2": 26345.9,
+      "volume_mm3": 222149.44,
+      "faces": 6092,
+      "stl_sha256": "32761c4af0e982e016fad980e67943bd3c445bedbe1745ab976bb8ae5d31f84f"
+    },
+    "Splice0": {
+      "size_mm": [
+        18.0,
+        96.0,
+        5.0
+      ],
+      "bed_mm2": 1667.2,
+      "volume_mm3": 8335.97,
+      "faces": 2556,
+      "stl_sha256": "52711816081718acb88a5eaf780535fae4808c90fc65e0de32f145357865c53f"
+    },
+    "Splice1": {
+      "size_mm": [
+        18.0,
+        96.0,
+        5.0
+      ],
+      "bed_mm2": 1667.2,
+      "volume_mm3": 8335.97,
+      "faces": 2556,
+      "stl_sha256": "52711816081718acb88a5eaf780535fae4808c90fc65e0de32f145357865c53f"
+    },
+    "Sun": {
+      "size_mm": [
+        126.897,
+        126.897,
+        7.0
+      ],
+      "bed_mm2": 11687.6,
+      "volume_mm3": 81813.15,
+      "faces": 8364,
+      "stl_sha256": "3c78dcac656d985c948213df659cd58fdbf275cf2843cbacabb68399b00a08ee"
+    },
+    "Carrier": {
+      "size_mm": [
+        172.0,
+        109.0,
+        79.0
+      ],
+      "bed_mm2": 6314.7,
+      "volume_mm3": 122634.6,
+      "faces": 8376,
+      "stl_sha256": "8c277d282ce917e4d0d4ebdb1bfb0ca46984a4541ddd3f5e5fae103840c72ac7"
+    },
+    "Crown": {
+      "size_mm": [
+        169.999,
+        185.994,
+        5.0
+      ],
+      "bed_mm2": 5144.2,
+      "volume_mm3": 25721.18,
+      "faces": 4056,
+      "stl_sha256": "5b3fc3b18e1aeee8a47e8cb15dc3a2a5d0614790b6282900aeb1cc297844595d"
+    },
+    "CageInput": {
+      "size_mm": [
+        31.194,
+        31.194,
+        7.0
+      ],
+      "bed_mm2": 580.6,
+      "volume_mm3": 4064.12,
+      "faces": 2168,
+      "stl_sha256": "86d92460352e626334c6ddbc3881fd48dbd8b4634fb899b155e284176a937d14"
+    },
+    "Planet": {
+      "size_mm": [
+        21.547,
+        21.547,
+        7.0
+      ],
+      "bed_mm2": 266.3,
+      "volume_mm3": 1863.87,
+      "faces": 1656,
+      "stl_sha256": "97c34a78a30766222d1ee5026df768fbb619fed43a89dd011669ae8dae82f49a"
+    },
+    "Boss": {
+      "size_mm": [
+        15.993,
+        15.996,
+        13.0
+      ],
+      "bed_mm2": 193.3,
+      "volume_mm3": 2513.09,
+      "faces": 420,
+      "stl_sha256": "bfcf129095b0ddf86fd83fdc1fd365f9f7a00b31c4bccbbf97c8809afa607f29"
+    },
+    "EscapeWheel": {
+      "size_mm": [
+        98.0,
+        98.0,
+        6.0
+      ],
+      "bed_mm2": 3989.1,
+      "volume_mm3": 23934.38,
+      "faces": 11976,
+      "stl_sha256": "ca0872a5c503977011c7a5953fe27c4363c1cfd71741feb4da0b4b8e58241938"
+    },
+    "Transfer": {
+      "size_mm": [
+        184.774,
+        184.774,
+        10.0
+      ],
+      "bed_mm2": 8975.4,
+      "volume_mm3": 63189.62,
+      "faces": 10686,
+      "stl_sha256": "5040591b21cdc5b8baf80358e9bd2ee7179f8ba4c2ffabde69939bd4b3135736"
+    },
+    "TransferPinion": {
+      "size_mm": [
+        21.285,
+        21.285,
+        8.0
+      ],
+      "bed_mm2": 194.6,
+      "volume_mm3": 1556.43,
+      "faces": 1656,
+      "stl_sha256": "fb1313ed4d09dd6f8080d4376d5e20787a7d0f772646c56d42a448fc53f7c481"
+    },
+    "DriveGear": {
+      "size_mm": [
+        203.999,
+        203.999,
+        12.0
+      ],
+      "bed_mm2": 10229.7,
+      "volume_mm3": 76138.49,
+      "faces": 17402,
+      "stl_sha256": "66ce80d3d9c6516caf8809355ad8405cdd3b9cb297964b970e4be83a184a9cd7"
+    },
+    "WindingHub": {
+      "size_mm": [
+        40.0,
+        39.992,
+        22.0
+      ],
+      "bed_mm2": 1037.1,
+      "volume_mm3": 22678.15,
+      "faces": 3164,
+      "stl_sha256": "4ea7a6e768f400356616539ea08fceb5d51ee7d54b4d26f28f13e71d1e7c812e"
+    },
+    "LiftRing": {
+      "size_mm": [
+        40.0,
+        39.992,
+        2.0
+      ],
+      "bed_mm2": 1108.8,
+      "volume_mm3": 2217.6,
+      "faces": 3172,
+      "stl_sha256": "040f6a16fa56ea85e2f755dff1e22a489f7025c36dc929336e4f6318f9f26c6d"
+    },
+    "Winder": {
+      "size_mm": [
+        132.827,
+        43.601,
+        24.0
+      ],
+      "bed_mm2": 2065.2,
+      "volume_mm3": 17539.32,
+      "faces": 2828,
+      "stl_sha256": "6b430061df8c9bf55f24cf828f9c2bac3a6fddb7db7aa3fe00ac0575d35961ef"
+    },
+    "Mainspring": {
+      "size_mm": [
+        178.518,
+        125.038,
+        36.0
+      ],
+      "bed_mm2": 5115.4,
+      "volume_mm3": 184207.17,
+      "faces": 370342,
+      "stl_sha256": "97236fadd6b98645041ff68b890cfd677422ac448f58db9b7d530d87765315ef"
+    },
+    "Bank": {
+      "size_mm": [
+        12.0,
+        20.0,
+        11.0
+      ],
+      "bed_mm2": 220.9,
+      "volume_mm3": 2429.47,
+      "faces": 300,
+      "stl_sha256": "1fe12528be3e619f5141544bfb91cb7c63df81a4c6b8cb5ecb4fb579c4a20456"
+    },
+    "Coupon": {
+      "size_mm": [
+        64.0,
+        32.0,
+        8.0
+      ],
+      "bed_mm2": 1689.4,
+      "volume_mm3": 13514.88,
+      "faces": 6712,
+      "stl_sha256": "212659eaed145bfd0f78bbb347cff567731d79795f813f43fd9505f5bea50734"
+    },
+    "DriveCoupon": {
+      "size_mm": [
+        94.0,
+        66.0,
+        6.0
+      ],
+      "bed_mm2": 4163.3,
+      "volume_mm3": 24980.02,
+      "faces": 9876,
+      "stl_sha256": "bc9e05b3227dcc3dfcdc86bcabc879f1773b9dbbdc6261e8744f58e39e69dbb2"
+    }
+  }
+}

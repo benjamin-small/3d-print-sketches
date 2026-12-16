@@ -1,0 +1,112 @@
+[
+  {
+    "ordered": true,
+    "options": {
+      "dt": 0.0002
+    },
+    "power": 1,
+    "efficiency": 0.7,
+    "wind": 320,
+    "catches": 10094,
+    "last_s": 5916.484,
+    "duration_s": 5921.4844,
+    "wind_left": 39.767,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.817,
+    "max_overlap_mm": 0.0258,
+    "mesh_error_deg": 2.3388,
+    "cage_turns": 51.7645,
+    "lash_mm": 0.38,
+    "max_separation_mm": 0.3911
+  },
+  {
+    "ordered": true,
+    "options": {
+      "dt": 0.0001
+    },
+    "power": 1,
+    "efficiency": 0.7,
+    "wind": 320,
+    "catches": 350,
+    "last_s": 199.6386,
+    "duration_s": 200.0,
+    "wind_left": 310.279,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.817,
+    "max_overlap_mm": 0.0255,
+    "mesh_error_deg": 2.3379,
+    "cage_turns": 1.7905,
+    "lash_mm": 0.38,
+    "max_separation_mm": 0.3909
+  },
+  {
+    "ordered": true,
+    "options": {
+      "dt": 0.0002
+    },
+    "power": 1,
+    "efficiency": 0.7,
+    "wind": 320,
+    "catches": 349,
+    "last_s": 199.808,
+    "duration_s": 200.0,
+    "wind_left": 310.31,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.817,
+    "max_overlap_mm": 0.0257,
+    "mesh_error_deg": 2.98788,
+    "cage_turns": 1.7849,
+    "lash_mm": 0.5,
+    "max_separation_mm": 0.4996
+  },
+  {
+    "ordered": true,
+    "options": {
+      "dt": 0.0002,
+      "cage_loss": 0.0004,
+      "loss": 4e-05,
+      "mu": 0.19,
+      "ecc": 0.08,
+      "seed": 29
+    },
+    "power": 0.85,
+    "efficiency": 0.6,
+    "wind": 280,
+    "catches": 6196,
+    "last_s": 3943.3542,
+    "duration_s": 3948.3546,
+    "wind_left": 107.997,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.65,
+    "max_overlap_mm": 0.0193,
+    "mesh_error_deg": 2.29219,
+    "cage_turns": 31.7714,
+    "lash_mm": 0.38,
+    "max_separation_mm": 0.3833
+  },
+  {
+    "ordered": true,
+    "options": {
+      "dt": 0.0002,
+      "cage_loss": 0.0004,
+      "loss": 4e-05,
+      "mu": 0.19,
+      "ecc": 0.08,
+      "seed": 29
+    },
+    "power": 0.85,
+    "efficiency": 0.6,
+    "wind": 320,
+    "catches": 7666,
+    "last_s": 4804.3852,
+    "duration_s": 4809.3856,
+    "wind_left": 107.188,
+    "peak_balance_deg": 10.7,
+    "peak_lever_deg": 4.67,
+    "max_overlap_mm": 0.021,
+    "mesh_error_deg": 2.30524,
+    "cage_turns": 39.3098,
+    "lash_mm": 0.38,
+    "max_separation_mm": 0.3854
+  }
+]

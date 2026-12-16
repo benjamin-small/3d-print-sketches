@@ -1,0 +1,117 @@
+{
+  "revision": 3,
+  "unit": "mm",
+  "physical_print_tested": false,
+  "parts": {
+    "Bed": {
+      "size_mm": [
+        144.0,
+        232.0,
+        65.0
+      ],
+      "bed_mm2": 32937.1,
+      "volume_mm3": 284249.1,
+      "faces": 8992,
+      "stl_sha256": "66a537fd7d9465effc0526d5e03cc4a425ffbb3d1a1da9e859f4705927f6d8e0"
+    },
+    "EscapeWheel": {
+      "size_mm": [
+        98.0,
+        98.0,
+        6.0
+      ],
+      "bed_mm2": 3916.2,
+      "volume_mm3": 23497.17,
+      "faces": 11976,
+      "stl_sha256": "06018a6f6781dc59c47c3ba6c517cdd799a322127dba1d69b2acf9bd20b9d672"
+    },
+    "Barrel": {
+      "size_mm": [
+        34.0,
+        33.993,
+        12.0
+      ],
+      "bed_mm2": 822.2,
+      "volume_mm3": 5362.91,
+      "faces": 3168,
+      "stl_sha256": "a293c7bb875506c41f9e30093d6bfdb13d653528f7edf83382e98d2dc69d16bb"
+    },
+    "PalletFork": {
+      "size_mm": [
+        71.494,
+        56.029,
+        8.0
+      ],
+      "bed_mm2": 725.7,
+      "volume_mm3": 5805.34,
+      "faces": 3324,
+      "stl_sha256": "9e49bf6892e2e3f35293a428825ad5be91740b314086c22d937066bafbc2e3fb"
+    },
+    "Balance": {
+      "size_mm": [
+        119.996,
+        119.964,
+        15.0
+      ],
+      "bed_mm2": 4565.0,
+      "volume_mm3": 40408.65,
+      "faces": 5014,
+      "stl_sha256": "5aa4f9d5f48bb033e7f8ffe6393159550782bf10682e31d12665a71854938dbd"
+    },
+    "Spring": {
+      "size_mm": [
+        114.26,
+        84.52,
+        3.0
+      ],
+      "bed_mm2": 1956.9,
+      "volume_mm3": 5870.44,
+      "faces": 110526,
+      "stl_sha256": "52cbefa0554f9bdb8fdbb1567cef349a198ba2e1484320baf123de7f16b3ad03"
+    },
+    "Stand": {
+      "size_mm": [
+        205.0,
+        182.544,
+        48.0
+      ],
+      "bed_mm2": 8677.0,
+      "volume_mm3": 79235.45,
+      "faces": 7148,
+      "stl_sha256": "b197ec9da2a2d1dc4414ab2e6b2d25f5ca544b0256cdad28903a0a8b71cda947"
+    },
+    "Reel": {
+      "size_mm": [
+        166.4,
+        166.385,
+        34.0
+      ],
+      "bed_mm2": 5747.5,
+      "volume_mm3": 50750.07,
+      "faces": 7878,
+      "stl_sha256": "a35818e4f56433edaca415a71be1a3e36c48a13d85d924bf30ac45359cdcf6ae"
+    },
+    "Mainspring": {
+      "size_mm": [
+        169.124,
+        134.253,
+        7.2
+      ],
+      "bed_mm2": 2569.8,
+      "volume_mm3": 18501.19,
+      "faces": 277656,
+      "stl_sha256": "bbbb96c69f5f3b953d1a990c7b91eedb87a2494d40ceab4dd578535cbb5563ba"
+    },
+    "Coupon": {
+      "size_mm": [
+        64.0,
+        32.0,
+        8.0
+      ],
+      "bed_mm2": 1689.4,
+      "volume_mm3": 13514.88,
+      "faces": 6712,
+      "stl_sha256": "212659eaed145bfd0f78bbb347cff567731d79795f813f43fd9505f5bea50734"
+    }
+  }
+}

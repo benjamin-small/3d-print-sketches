@@ -1,0 +1,298 @@
+<!doctype html>
+<html lang="en">
+  <meta charset="utf-8" /><meta
+    name="viewport"
+    content="width=device-width,initial-scale=1"
+  /><title>Orbit · One wind</title>
+  <style>
+    * {
+      box-sizing: border-box;
+    }
+    body {
+      margin: 0;
+      background: #eeede7;
+      color: #172e3c;
+      font:
+        15px -apple-system,
+        BlinkMacSystemFont,
+        Arial,
+        sans-serif;
+    }
+    main {
+      height: 100dvh;
+      display: grid;
+      grid-template-columns: minmax(0, 1fr) 342px;
+      grid-template-rows: 1fr auto;
+    }
+    #area {
+      position: relative;
+      min-height: 0;
+      background: radial-gradient(ellipse, #fcfcfa 12%, #e6e5de);
+    }
+    canvas {
+      position: absolute;
+      inset: 0;
+      display: block;
+      cursor: grab;
+    }
+    canvas:active {
+      cursor: grabbing;
+    }
+    aside {
+      background: #fcfbf7;
+      padding: 20px 24px;
+      overflow: auto;
+      border-left: 1px solid #d7d9d4;
+    }
+    h1 {
+      font:
+        normal 36px/1.04 Georgia,
+        serif;
+      letter-spacing: -1px;
+      margin: 12px 0;
+    }
+    small {
+      font:
+        600 11px ui-monospace,
+        monospace;
+      letter-spacing: 1.5px;
+      color: #476473;
+    }
+    p {
+      line-height: 1.52;
+      font-size: 14px;
+      color: #536571;
+      margin: 10px 0 20px;
+    }
+    button,
+    select {
+      cursor: pointer;
+      border: 1px solid #c8d0d0;
+      padding: 8px 9px;
+      background: #fffef9;
+      font-weight: 500;
+      font-family: inherit;
+      font-size: 14px;
+      border-radius: 6px;
+      color: inherit;
+    }
+    button:hover {
+      background: #dbebe9;
+    }
+    .on,
+    #play {
+      background: #173747;
+      color: white;
+      border-color: #173747;
+    }
+    #play {
+      min-width: 80px;
+    }
+    #views {
+      display: flex;
+      position: absolute;
+      top: 18px;
+      left: 50%;
+      transform: translateX(-50%);
+      gap: 4px;
+      white-space: nowrap;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 96%;
+      width: max-content;
+    }
+    #hint {
+      position: absolute;
+      bottom: 15px;
+      text-align: center;
+      pointer-events: none;
+      font-size: 12px;
+      color: #516672;
+      text-shadow: 0 0 3px white;
+      background: #fcfbf7eb;
+      width: max-content;
+      padding: 5px 11px;
+      border-radius: 20px;
+      left: 50%;
+      transform: translateX(-50%);
+    }
+    footer {
+      grid-column: 1/-1;
+      background: #fcfbf7;
+      border-top: 1px solid #d7d9d4;
+      padding: 18px 25px;
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+    input {
+      accent-color: #08787e;
+      flex: 1;
+      min-width: 70px;
+    }
+    .row {
+      border-top: 1px solid #d9deda;
+      display: flex;
+      gap: 10px;
+      padding: 7px 0;
+      align-items: center;
+    }
+    .swatch {
+      width: 10px;
+      height: 10px;
+      border-radius: 50%;
+    }
+    output {
+      font:
+        14px ui-monospace,
+        monospace;
+      margin-left: auto;
+      white-space: nowrap;
+      flex-wrap: wrap;
+      justify-content: center;
+      max-width: 96%;
+      width: max-content;
+    }
+    .note {
+      font-size: 12px;
+    }
+    section {
+      padding-top: 22px;
+      border-top: 1px solid #d9deda;
+    }
+    svg {
+      margin: 10px 0;
+      width: 100%;
+    }
+    #contact {
+      display: block;
+      font-size: 18px;
+      margin: 10px 0 17px;
+    }
+    #next {
+      width: auto;
+    }
+    @media (max-width: 950px) {
+      #views {
+        max-width: 96%;
+        flex-wrap: wrap;
+        justify-content: center;
+        width: max-content;
+      }
+      #views button {
+        padding: 7px 9px;
+        font-size: 12px;
+      }
+    }
+    @media (max-width: 760px) {
+      main {
+        height: auto;
+        display: flex;
+        flex-direction: column;
+      }
+      #area {
+        height: 68dvh;
+      }
+      footer {
+        order: 1;
+        padding: 12px;
+        flex-wrap: wrap;
+        gap: 8px;
+      }
+      aside {
+        order: 2;
+        padding: 22px;
+      }
+      h1 {
+        font-size: 30px;
+      }
+      button,
+      select {
+        padding: 9px;
+        font-size: 12px;
+      }
+      #clock {
+        font-size: 12px;
+      }
+      #scrub {
+        flex-basis: 100%;
+        order: -1;
+      }
+    }
+  </style>
+  <main>
+    <div id="area">
+      <nav id="views">
+        <button id="overview">Assembly</button><button id="top">Top</button
+        ><button id="detail">Pallets</button
+        ><button id="explode">Exploded</button>
+      </nav>
+      <div id="hint"></div>
+    </div>
+    <aside>
+      <small>TOURBILLON &nbsp; / &nbsp; ORBIT 05</small>
+      <h1>Tourbillon</h1>
+      <p>
+        The gold cage carries the balance and escapement around a fixed sun
+        gear. Follow its tab through a full revolution.
+      </p>
+      <div class="row">
+        <i class="swatch" style="background: #137d8a"></i>Balance<output
+          id="deg2"
+        ></output>
+      </div>
+      <div class="row">
+        <i class="swatch" style="background: #dfb550"></i>Pallet lever<output
+          id="deg1"
+        ></output>
+      </div>
+      <div class="row">
+        <i class="swatch" style="background: #bd7827"></i>Escape wheel<output
+          id="deg0"
+        ></output>
+      </div>
+      <div class="row">Cage travel<output id="turns"></output></div>
+      <div class="row">Wind left<output id="drop"></output></div>
+      <div class="row">Spring torque<output id="torque"></output></div>
+      <div class="row">Clutch<output id="pin"></output></div>
+      <section>
+        <small>BALANCE &nbsp; / &nbsp; 10 SECOND WINDOW</small
+        ><svg viewBox="0 0 500 76">
+          <path d="M0 38H500" stroke="#b3bebb" />
+          <polyline id="line" fill="none" stroke="#137D8A" stroke-width="2.5" />
+          <path id="cursor" d="M0 0V76" stroke="#e54d30" stroke-width="4" />
+        </svg>
+      </section>
+      <small>LAST CATCH</small><strong id="contact"></strong
+      ><button id="next">Next catch</button> <button id="hour">1 hour</button
+      ><button id="end">Final 15 s</button>
+      <p class="note">
+        Winding is illustrated. MuJoCo models the run with estimated stiffness
+        and friction.
+      </p>
+    </aside>
+    <footer>
+      <button id="play">Pause</button><button id="reset">Wind</button
+      ><input
+        id="scrub"
+        aria-label="Time"
+        type="range"
+        min="0"
+        step=".001"
+      /><output id="clock"></output
+      ><select id="speed" aria-label="Playback rate">
+        <option value=".1">0.1×</option>
+        <option value=".25">0.25×</option>
+        <option value=".5">0.5×</option>
+        <option value="1" selected>1×</option>
+        <option value="12">12×</option>
+        <option value="60">60×</option>
+        <option value="120">120×</option>
+        <option value="300">300×</option>
+      </select>
+    </footer>
+  </main>
+  <script>
+    BUNDLE_PLACEHOLDER;
+  </script>
+</html>

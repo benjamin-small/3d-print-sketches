@@ -1,0 +1,86 @@
+[
+  {
+    "wind": 320,
+    "seconds": 29.9999,
+    "dt": 0.000125,
+    "lash_mm": 0.38,
+    "mesh_stiffness_N_m": 100000,
+    "max_separation_mm": 0.0345,
+    "peak_force_N": 2.101,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.54125
+  },
+  {
+    "wind": 320,
+    "seconds": 29.9999,
+    "dt": 6.25e-05,
+    "lash_mm": 0.38,
+    "mesh_stiffness_N_m": 100000,
+    "max_separation_mm": 0.0318,
+    "peak_force_N": 2.091,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.541125
+  },
+  {
+    "wind": 180,
+    "seconds": 29.9999,
+    "dt": 0.000125,
+    "lash_mm": 0.38,
+    "mesh_stiffness_N_m": 100000,
+    "max_separation_mm": 0.036,
+    "peak_force_N": 1.189,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.729875
+  },
+  {
+    "wind": 90,
+    "seconds": 29.9999,
+    "dt": 0.000125,
+    "lash_mm": 0.38,
+    "mesh_stiffness_N_m": 100000,
+    "max_separation_mm": 0.0372,
+    "peak_force_N": 0.76,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.97675
+  },
+  {
+    "wind": 320,
+    "seconds": 29.9999,
+    "dt": 0.000125,
+    "lash_mm": 0.25,
+    "mesh_stiffness_N_m": 30000,
+    "max_separation_mm": 0.0089,
+    "peak_force_N": 1.874,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.545
+  },
+  {
+    "wind": 320,
+    "seconds": 29.9999,
+    "dt": 0.000125,
+    "lash_mm": 0.5,
+    "mesh_stiffness_N_m": 200000,
+    "max_separation_mm": 0.0429,
+    "peak_force_N": 2.213,
+    "ordered": true,
+    "catches": 62,
+    "last_s": 29.548875
+  },
+  {
+    "wind": 320,
+    "seconds": 1137.8894,
+    "dt": 0.000125,
+    "lash_mm": 0.38,
+    "mesh_stiffness_N_m": 100000,
+    "max_separation_mm": 0.0345,
+    "peak_force_N": 2.101,
+    "ordered": true,
+    "catches": 2312,
+    "last_s": 1133.88925
+  }
+]

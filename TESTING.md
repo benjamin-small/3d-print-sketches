@@ -10,9 +10,9 @@ python3 -m venv .venv
 .venv/bin/python -m coverage xml
 ```
 
-Measured on 2026-11-25 with Python 3.14 and coverage.py 7.16.2: **99.4%
+Measured on 2026-12-16 with Python 3.14 and coverage.py 7.16.2: **99.4%
 statement coverage** of `diamond-art-tray/build_tray.py` and
-`train-track/build_track.py` together (677 of 681 statements), with **16 passing
+`train-track/build_track.py` together (677 of 681 statements), with **41 passing
 tests**. The terminal report rounds this to 99%. `.coveragerc` requires at least
 95%; CI measures the same sources and uploads `coverage.xml`.
 Re-run the commands and update this baseline when source or test scope changes.
@@ -48,6 +48,53 @@ Train track (`tests/test_train_track.py`):
   preview and identical print packs. Compare the committed exports with the
   committed report.
 
+Tourbillon study 1 (`tests/test_escapement.py`)
+
+- Check the FreeCAD archive, saved fit parameters, replay poses, contact order,
+  pallet and fork clearances, stop clearance and saved simulation results.
+- The default suite reads the committed files. Rebuilding the solids, sampling
+  solid intersections and running fresh dynamics require the separate
+  [FreeCAD and MuJoCo steps](tourbillon/README.md). The coverage gate measures
+  the tray and track generators only.
+
+Gravity bench revision 2 (`tests/test_bench.py`)
+
+- Compare all eight STL and core 3MF meshes and their checksums, dimensions,
+  volume, bed contact orientation, steep faces and packaged copies.
+- Verify the recorded contact sequence, stop and fork clearance, spring
+  calculations, interference report, slicer evidence and 14 simulation cases.
+- The default suite reads saved artifacts. See the [bench build](tourbillon/bench/BUILD.md)
+  to regenerate FreeCAD geometry, Bambu Studio slices and MuJoCo runs.
+
+Windup revision 3 (`tests/test_windup.py`)
+
+- Compare ten pairs of STL and core 3MF files, slicer reports, continuous spring
+  perimeters, saved CAD and the two print packs. Confirm the Gravity archive
+  and the seven shared STL meshes remain identical to revision 2.
+- Check torque against stored energy, winding limits, cord travel, sampled
+  contacts, 14 working trials, the unpowered control and the nominal run-down.
+  See [Windup build](tourbillon/mainspring/BUILD.md) to regenerate the evidence.
+  The suite does not measure the actual material, bearing friction or fatigue.
+
+Reserve revision 4 (`tests/test_reserve.py`)
+
+- Compare 19 meshes in both formats with recorded slices and pack contents.
+  Check both gear stages, clutch travel, root clearances, spring energy,
+  ratio, ordered contacts, runtime sensitivity and backlash runs.
+- See [Reserve build](tourbillon/reserve/BUILD.md) to regenerate the evidence.
+  The runtime checks use saved simulations. Actual runtime and clutch fit
+  have not been measured.
+
+Orbit revision 5 (`tests/test_orbit.py`)
+
+- Compare all 24 STL and model-only 3MF pairs with the slicing evidence and both packs.
+  Check cage and gear ratios, three tooth meshes, spring energy, clutch travel,
+  the one-hour trace, contact order and the last catch of the stored trials.
+  Verify the 11 separate solids in the PETG first plate, the shared coupon and
+  spring volumes, and the recorded slicer coverage of all pinion tips.
+- The standard tests read saved artifacts. Follow the [Orbit build](tourbillon/orbit/BUILD.md)
+  to rerun FreeCAD, Bambu Studio and MuJoCo. The model has no physical test data.
+
 ## Limits
 
 Coverage measures executed Python statements, not proof of printability or every
@@ -55,7 +102,7 @@ possible geometry configuration. The uncovered statements are two tray renderer 
 off-screen/degenerate projected triangles and the two script entrypoints.
 The suite executes `main()` directly, including rendering and packaging.
 
-Tests cover the current default dimensions. They do not validate Bambu Studio or
+The tray and track tests cover their current default dimensions. They do not validate Bambu Studio or
 OrcaSlicer import/slicing, printer settings, physical fit, warping, durability,
 sorting performance, or an independent OpenSCAD render. Train-track checks
 against the green piece use caliper measurements; the green knob's neck

@@ -1,0 +1,51 @@
+{
+  "transfer": [
+    {
+      "distance": 100.8,
+      "contact_ratio": 1.5831,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 100.95,
+      "contact_ratio": 1.4711,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 101.1,
+      "contact_ratio": 1.36,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "driver": [
+    {
+      "distance": 110.39999999999999,
+      "contact_ratio": 1.5859,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.55,
+      "contact_ratio": 1.4738,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.69999999999999,
+      "contact_ratio": 1.3626,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "inner_root_mm": 5.6869,
+  "outer_root_mm": 2.3518,
+  "vertical_mm": 13.036,
+  "stop_clearance_mm": 3.7119,
+  "pin_travel_mm": 14,
+  "disengaged_gap_mm": 5,
+  "engagement_mm": 9,
+  "clutch_positions": 18,
+  "pin_load_N": 8.069752445795688
+}

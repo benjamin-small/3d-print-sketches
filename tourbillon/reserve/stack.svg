@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1160" height="780" viewBox="0 0 1160 780">
+<title>Reserve 04 drive stack and clutch operation</title>
+<style>
+text{font:18px Arial,sans-serif;fill:#183747}.title{font:bold 32px Georgia,serif}.cap{font:bold 15px monospace;letter-spacing:1px;fill:#137783}.small{font-size:16px}.lit{fill:white;font-weight:bold}.bold{font-weight:bold}.line{stroke:#627785;fill:none;stroke-width:1.2}
+</style>
+<rect width="1160" height="780" fill="#fafaf6"/>
+<text x="44" y="53" class="title">Reserve 04   /   Drive stack</text>
+<text x="44" y="89" class="cap">SIDE SECTION   ·   HEIGHTS IN MM FROM TOP OF DECK   ·   SCHEMATIC</text>
+<g transform="translate(270 571) scale(6 -6)">
+<rect x="-34" y="-8" width="68" height="8" fill="#23384d"/>
+<path d="M-4 0H4V13H-4ZM-4 25H4V26H-4Z" fill="#b07744"/>
+<path d="M-34 13H34V20H20V25H-20V20H-34Z" fill="#edb144"/>
+<rect x="-20" y="26" width="40" height="22" fill="#147781"/>
+<rect x="-8" y="13" width="16" height="12" fill="#e9ebe5"/>
+<rect x="-8" y="26" width="16" height="22" fill="#e9ebe5"/>
+<path d="M-8 13H8V18H-8ZM-8 20H8V25H-8ZM-8 26H8V31H-8ZM-8 43H8V48H-8Z" fill="#a4b5bd"/>
+<rect x="-2.5" y="-8" width="5" height="60" fill="#617780"/>
+<rect x="-20" y="48" width="40" height="10" fill="#d65032"/>
+<rect x="-20" y="58" width="40" height="2" fill="#147781"/>
+<rect x="-6" y="48" width="12" height="12" fill="#fafaf6"/>
+<rect x="-2.5" y="48" width="5" height="4" fill="#617780"/>
+<rect x="-3.6" y="48.4" width="7.2" height="3.6" fill="#23384d"/>
+<path d="M-20 60H20V66H10V76H-10V66H-20Z" fill="#af692a"/>
+<rect x="14.3" y="16" width="3.4" height="50" fill="#f6f5f0"/>
+<path d="M14.5 16H17.5V66H19V71H13V66H14.5Z" fill="#963424"/>
+</g>
+<path class="line" d="M392 193H479M392 217H479M392 252H479M392 346H479M392 418H479M477 472H482M297 535H479M376 145H479"/>
+<g class="small">
+<text x="488" y="150">3 × 50 pin</text><text x="488" y="198">Winder 60–66</text><text x="488" y="222">LiftRing 58–60</text><text x="488" y="257">Spring 48–58</text>
+<text x="488" y="351">Hub 26–48</text><text x="488" y="423">Shim 25–26</text><text x="488" y="477">Gear 13–25</text><text x="488" y="540">Tube 0–13</text><text x="488" y="599">Deck −8–0</text>
+</g>
+<text x="45" y="665" class="bold">5 × 60 shaft   /   Four 625 bearings</text>
+<text x="45" y="698">Seat at Z = 13–18, 20–25, 26–31 and 43–48.</text>
+<text x="45" y="727">Leave 0.4 mm free play under the keeper.</text>
+<path d="M650 127V735" stroke="#c0ccce"/>
+<text x="696" y="152" class="cap">01    LIFT THE PIN</text>
+<text x="696" y="186">Hold the grip. Lift the pin 14 mm.</text>
+<text x="696" y="213">Its tip now clears the gear by 5 mm.</text>
+<text x="696" y="273" class="cap">02    WIND CLOCKWISE FROM ABOVE</text>
+<circle cx="864" cy="403" r="96" fill="#e5efea"/>
+<path d="M862 403L959 420" stroke="#bd844f" stroke-width="10" stroke-dasharray="6 5"/>
+<path d="M864 403L949 354" stroke="#bd844f" stroke-width="10"/>
+<rect x="958" y="393" width="14" height="20" fill="#137783"/>
+<path d="M960 441A104 104 0 1 1 929 322" fill="none" stroke="#cf4625" stroke-width="3"/>
+<path d="M936 329L918 323L928 313Z" fill="#cf4625"/>
+<circle cx="864" cy="403" r="18" fill="#23384d"/>
+<text x="985" y="362" class="small">320°</text><text x="984" y="411" class="small">Stop</text><text x="984" y="442" class="small">Rest</text>
+<text x="696" y="567" class="cap">03    SEAT THE PIN</text>
+<text x="696" y="601">Back off to the nearest hole at or below</text>
+<text x="696" y="628">320°. Lower the pin until its head sits flat.</text>
+<text x="696" y="655">Confirm 9 mm of engagement before release.</text>
+<text x="696" y="718" class="bold">Keep hold of the grip while disengaged.</text>
+</svg>
