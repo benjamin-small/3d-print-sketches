@@ -1,6 +1,6 @@
 # Rebuild Orbit 05 on macOS
 
-Start in this directory. Keep the shared bench and viewer sources beside it. The scripts regenerate this revision in place. Use the repository's Python 3.14 environment, FreeCAD 26.3, Bambu Studio with the bundled X1C profiles, the Clang command line tools, Node and npm.
+Start in this directory. Keep the shared bench and viewer sources beside it. The scripts regenerate this revision in place. Use the repository's Python 3.14 environment, FreeCAD 26.3, Bambu Studio with the bundled H3C profiles, the Clang command line tools, Node and npm.
 
 ```sh
 work=$(mktemp -d)
@@ -32,6 +32,8 @@ open "$work/Orbit.html"
 ```
 
 Review the replay, fit, slices and simulation reports. Refresh README.md, stack.svg and preview.png for any changes. Use `../../.venv/bin/python release.py --pack` and run the commands in [TESTING.md](../../TESTING.md). The identical revision and generic print packs include model geometry, instructions, fit chart and evidence. The native CAD file, simulation trace and standalone replay are separate.
+
+The original simulation and trace use the X1 Carbon reference masses at the `orbit-v5-printable` tag. The updated slicer reports and print instructions use the H3C 0.4 mm standard-flow profile. To reproduce the original dynamics exactly, use the tagged revision. Running the whole pipeline above will calculate a new simulation using the H3C estimates. For a print-only recheck of existing geometry, run check_slice.py, proof.py and draw_proof.py, review the two reports, then repackage.
 
 ## CAD and motion
 

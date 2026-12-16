@@ -1,12 +1,14 @@
 # Orbit · Revision 5
 
-**Printable prototype · orbit-v5-printable** · [Start with the PETG fit and gear plate](petg/README.md) before printing the full mechanism. Physical validation is pending.
+**Printable prototype · Orbit v5 · H3C** · [Start with the PETG fit and gear plate](petg/README.md) before printing the full mechanism. Physical validation is pending.
 
 A horizontal, spring-powered tourbillon demonstrator. The entire escapement and balance travel with the cage. The gold tab points toward the escape wheel. Underneath, a 16-tooth planet drives that wheel as it rolls around the fixed 104-tooth sun. A printed PETG mainspring drives the cage through two gear pairs. A smaller printed spiral returns the balance. The manual clutch allows winding with the motor attached.
 
 ![Assembled mechanism running under simulated power](preview.png)
 
 ## Does it run for an hour?
+
+The runtime study below uses the original `orbit-v5-printable` mass estimates. The H3C update verifies slicing on the same geometry. It does not measure physical running time.
 
 **Yes in the nominal model, with 38 min 30 s to spare.** At exactly one hour the cage had made 31.72 turns, the pallets had caught 6,187 pins, and 148.3° of wind remained. The last catch came at 5,909.896 s with 41.4° still wound. The replay includes five more seconds to confirm the stall. The cage averages about 115 seconds per revolution. Its speed varies with torque. This is a motion demonstrator without hands or a calibrated time display.
 
@@ -34,12 +36,12 @@ Open Orbit-v5.FCStd in FreeCAD to inspect the stack. The pose properties move gr
 
 ## Print in stages
 
-Use one model-only 3MF or STL per plate, as oriented, 100% in mm. The reference Bambu Studio slices used X1 Carbon, 0.4 mm nozzle, PETG Basic, textured PEI, 0.20 Standard, four Classic wall loops, 50 mm/s outer walls, no supports or brim, 95% Grid infill except 15% for both decks. All 24 plates sliced without a plate warning. Including coupons the estimate is **1,092 g and 36 h 38 min**. MotorDeck needs 234 × 237.3 mm. No machine instructions are included.
+Use one model-only 3MF or STL per plate, as oriented, 100% in mm. The reference Bambu Studio slices used the H3C, 0.4 mm standard-flow nozzle, PETG Basic, textured PEI, 0.20 Standard, four Classic wall loops, 50 mm/s outer walls, no supports or brim, 95% Grid infill except 15% for both decks. All 24 plates sliced without a plate warning. Including coupons the estimate is **1,092 g and 32 h 02 min**. MotorDeck needs 234 × 237.3 mm. No machine instructions are included.
 
 1. **Coupon and DriveCoupon first.** For Coupon use the included bench/fit-guide.svg. For DriveCoupon hold the notch left and the largest holes up. From left to right the 608 bores measure 22.02, 22.12 and 22.22. The 625 bores beneath them measure 16.02, 16.12 and 16.22. Each bottom group tests the 8 mm shaft (8.00/8.10/8.20), 5 mm shaft (5.00/5.10/5.20) and 4 mm sliding pin (4.30/4.40/4.55). Check the actual bearings, pins and shafts. Correct bore fits locally. Avoid scaling the gears.
 2. **Test the drivetrain unloaded.** Print HeadDeck, MotorDeck, Splice0, Splice1, CageInput, Sun, Carrier, Planet, Boss, EscapeWheel, Transfer, TransferPinion and DriveGear. Check flatness, tooth edges and bore alignment. A bearing should turn as freely installed as loose. Deburr the first layer. Reject tilted axles or gear binding.
 3. **Test the oscillator.** Print PalletFork, Balance, Spring and Crown. Verify free motion and alternating catches under gentle forward pressure before adding the motor spring.
-4. **Test the motor.** Print WindingHub, LiftRing, Winder, Bank and Mainspring. The mainspring is about 214 g and 6 h 48 min. Cool fully, lift evenly and inspect every turn for gaps, fused strands, buckling or cracks. Check both roots before each wind.
+4. **Test the motor.** Print WindingHub, LiftRing, Winder, Bank and Mainspring. The mainspring is about 214 g and 6 h 08 min. Cool fully, lift evenly and inspect every turn for gaps, fused strands, buckling or cracks. Check both roots before each wind.
 
 ## Hardware
 

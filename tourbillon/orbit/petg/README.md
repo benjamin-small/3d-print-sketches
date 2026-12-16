@@ -1,6 +1,6 @@
 # Can I print Orbit v5 in PETG?
 
-**Start with the [first plate](Orbit-v5-first-plate.3mf).** The X1 Carbon profile with a 0.4 mm nozzle can slice every part, including the two printed springs. The biggest unknowns are how much torque the tall spiral retains under load and whether the gear train turns freely enough to use it. This is a printable prototype with no physical test results. The [assembly guide](../README.md) lists the steel shafts, pins, bearings, spacers and screws needed.
+**Start with the [first plate](Orbit-v5-first-plate.3mf).** The H3C profile with a 0.4 mm nozzle can slice every part, including the two printed springs. The biggest unknowns are how much torque the tall spiral retains under load and whether the gear train turns freely enough to use it. This is a printable prototype with no physical test results. The [assembly guide](../README.md) lists the steel shafts, pins, bearings, spacers and screws needed.
 
 ![First plate and gear test key](first-plate.png)
 
@@ -10,14 +10,14 @@ Import at 100% in millimeters. Keep all 11 pieces in their relative positions on
 
 | Setting | Reference slice |
 |---|---|
-| Machine and material | X1 Carbon, 0.4 mm, Bambu PETG Basic, textured PEI |
+| Machine and material | H3C, 0.4 mm standard flow, Bambu PETG Basic, textured PEI |
 | Process | 0.20 mm Standard, Classic wall generator, 4 wall loops |
 | Outer wall | 50 mm/s, 0.42 mm line width |
 | Infill | 95% Grid. Use 15% Grid only for the two production decks |
 | Support and brim | Off |
 | Compensation | Stock 0.15 mm elephant foot, zero XY hole and contour compensation |
 
-The first plate sliced at **83.39 g and 3 h 10 min**. For a smaller first step, print just **Coupon.3mf** at 15.83 g and about 37 min. Use dry filament per the spool instructions. If your material is PETG HF or another brand, use its own profile and repeat the checks. Inspect the preview for missing teeth, strings across the spring and disconnected paths. Check the first layer and let the plate cool before removal.
+The first plate sliced at **83.38 g and 2 h 48 min**. For a smaller first step, print just **Coupon.3mf** at 15.82 g and about 33 min. Use dry filament per the spool instructions. If your material is PETG HF or another brand, use its own profile and repeat the checks. Inspect the preview for missing teeth, strings across the spring and disconnected paths. Check the first layer and let the plate cool before removal.
 
 ## What to measure
 
@@ -50,9 +50,9 @@ A steady increase under load indicates creep or a slipping clamp. Recheck the se
 
 ## When to continue
 
-Only proceed when the fits and gear tests work and the spring returns freely. The full production set alone is about 1,092 g and 36 h 38 min. If you use the first plate and skip its two coupons and timing spring in the production set, budget **about 1,124 g and 37 h 50 min** before retries. Allow more than one 1 kg spool. Keep the remaining production files separate.
+Only proceed when the fits and gear tests work and the spring returns freely. The full production set alone is about 1,092 g and 32 h 02 min. If you use the first plate and skip its two coupons and timing spring in the production set, budget **about 1,124 g and 33 h 05 min** before retries. Allow more than one 1 kg spool. Keep the remaining production files separate.
 
-Check both decks on a flat surface. MotorDeck spans 234 × 237.3 mm, so inspect its position relative to the excluded corner in your own preview. Roll the assembled train before installing the fork. Print the 214 g mainspring last. Use the staged winding procedure and guarding in the assembly guide. The 320° simulation is a design point. A physical one-hour run still requires a timed test.
+Check both decks on a flat surface. MotorDeck spans 234 × 237.3 mm and fits inside the 330 × 320 mm print area in the H3C profile. Check placement and first-layer adhesion in your own preview. Roll the assembled train before installing the fork. Print the 214 g mainspring last. Use the staged winding procedure and guarding in the assembly guide. The 320° simulation is a design point. A physical one-hour run still requires a timed test.
 
 ## Digital evidence
 

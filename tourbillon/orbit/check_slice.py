@@ -10,9 +10,9 @@ from tip_check import PINIONS, measure
 ROOT = Path(__file__).resolve().parent
 APP = Path("/Applications/BambuStudio.app/Contents")
 BBL = APP / "Resources/profiles/BBL"
-MACHINE = "Bambu Lab X1 Carbon 0.4 nozzle"
-FILAMENT = "Bambu PETG Basic @BBL X1C"
-PROCESS = "0.20mm Standard @BBL X1C"
+MACHINE = "Bambu Lab H3C 0.4 nozzle"
+FILAMENT = "Bambu PETG Basic @BBL H3C"
+PROCESS = "0.20mm Standard @BBL H3C"
 
 
 def profile(kind, name):
@@ -35,7 +35,7 @@ def check(name, tmp, path=None):
         curr_bed_type="Textured PEI Plate",
         enable_support="0",
         brim_type="no_brim",
-        outer_wall_speed=["50", "50"],
+        outer_wall_speed=["50"] * len(process["outer_wall_speed"]),
     )
     for kind, item in [
         ("process", process),
@@ -78,7 +78,12 @@ def check(name, tmp, path=None):
         plate["warning_message"]
         or stats["return_code"]
         or settings["enable_support"] != "0"
-        or settings["printer_model"] != "Bambu Lab X1 Carbon"
+        or settings["printer_model"] != "Bambu Lab H3C"
+        or settings["printer_settings_id"] != MACHINE
+        or settings["print_settings_id"] != PROCESS
+        or settings["filament_settings_id"] != [FILAMENT]
+        or settings["nozzle_diameter"] != ["0.4"]
+        or settings["nozzle_volume_type"] != ["Standard"]
         or settings["filament_type"] != ["PETG"]
         or settings["curr_bed_type"] != "Textured PEI Plate"
         or settings["sparse_infill_density"] != infill

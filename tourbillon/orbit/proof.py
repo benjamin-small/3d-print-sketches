@@ -8,7 +8,7 @@ import manifold3d as md
 import trimesh
 import numpy as np
 
-from check_slice import check as slice_plate
+from check_slice import MACHINE, FILAMENT, PROCESS, check as slice_plate
 import motor as m
 from teeth import profile
 from export import check, write_3mf
@@ -108,6 +108,9 @@ if __name__ == "__main__":
             )
             for i, (name, n, k, mod, d) in enumerate(PAIRS, 1)
         ],
+        machine=MACHINE,
+        filament=FILAMENT,
+        process=PROCESS,
         slice=result,
     )
     (OUT / "first-plate.json").write_text(json.dumps(evidence, indent=2) + "\n")

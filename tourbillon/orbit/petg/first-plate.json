@@ -173,9 +173,12 @@
       "tip_mm": 0.5473
     }
   ],
+  "machine": "Bambu Lab H3C 0.4 nozzle",
+  "filament": "Bambu PETG Basic @BBL H3C",
+  "process": "0.20mm Standard @BBL H3C",
   "slice": {
-    "grams": 83.39,
-    "seconds": 11373,
+    "grams": 83.38,
+    "seconds": 10085,
     "layers": 50,
     "min_outer_wall_sections": 1,
     "infill": "95%",

@@ -241,6 +241,13 @@ class OrbitTests(unittest.TestCase):
             [x["centers_mm"] for x in evidence["pairs"]], [72, 105.75, 110.55]
         )
         report = read("slicing.json")
+        for key, expected in (
+            ("machine", "Bambu Lab H3C 0.4 nozzle"),
+            ("process", "0.20mm Standard @BBL H3C"),
+            ("filament", "Bambu PETG Basic @BBL H3C"),
+        ):
+            self.assertEqual(report[key], expected)
+            self.assertEqual(evidence[key], expected)
         self.assertEqual(report["sparse_infill_pattern"], "grid")
         self.assertEqual(report["wall_generator"], "classic")
         for name, n in [("Planet", 16), ("CageInput", 24), ("TransferPinion", 16)]:

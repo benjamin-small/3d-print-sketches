@@ -85,7 +85,7 @@ def text(x, y, s, sz=13, c=ink, b=False):
 
 
 text(0.048, 0.956, "Orbit 05    /    PETG first plate", 26, ink, True)
-text(0.53, 0.944, "X1 CARBON     •     0.4 MM     /     0.20 STANDARD", 13, teal, True)
+text(0.53, 0.944, "H3C    PETG BASIC     •     0.4 MM     /     0.20 STANDARD", 13, teal, True)
 text(0.53, 0.855, "Check the fits", 17, ink, True)
 text(
     0.53,
