@@ -10,6 +10,7 @@ My daughter loves diamond art and asked me to design a sorting tray for her. Tha
 | Project | Description |
 |---|---|
 | [Diamond art tray](diamond-art-tray/README.md) | A sorting tray with 14 valleys, a flat rear shelf, a pouring spout with a tapered stopper, and a sliding lid. |
+| [Sweater LED battery holder](sweater-battery/README.md) | Two CR2032 cells and a slide switch in a screw-closed PETG case. [Build log](sweater-battery/BUILD-LOG.md) and [print pack](sweater-battery/sweater-v2-print-pack.zip). |
 
 The current tray has 3 mm-wide valley bottoms and ridges that are 1 mm tall and 1.5 mm wide at the base. Rounded ridge shoulders and a gentle ramp from the rear shelf are intended to help the drills shuffle and settle flat-side down. Its footprint is 164 × 67.8 mm.
 
@@ -17,7 +18,7 @@ The current tray has 3 mm-wide valley bottoms and ridges that are 1 mm tall and 
 
 Download the [revision 7 print pack](diamond-art-tray/diamond-art-tray-v7-print-pack.zip) for STL and model-only 3MF files to import into Bambu Studio. The [project README](diamond-art-tray/README.md) contains assembly instructions, fit-test parts, dimensions, and build commands.
 
-The models pass digital geometry and clearance checks. Physical print fit and Bambu Studio slicing are still unverified.
+The tray models pass digital geometry and clearance checks. Physical print fit and Bambu Studio slicing are still unverified.
 
 Each design lives in its own subdirectory so its source, documentation, previews, and printable files stay together.
 

@@ -1,0 +1,37 @@
+{
+  "revision": 2,
+  "model_xml_sha256": "551b66b0ce41de29bb8af16539da31a67fbb29b0ba08e3dc3fd939cd26c76b4b",
+  "date": "2026-12-19",
+  "slicer": "Bambu Studio 02.09.02.65",
+  "machine": "Bambu Lab H3C 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H3C",
+  "filament": "Bambu PETG Basic @BBL H3C",
+  "plate": "Textured PEI Plate",
+  "wall_loops": 4,
+  "outer_wall_speed_mm_s": 50,
+  "infill": "15% grid",
+  "supports": false,
+  "brim": false,
+  "layer_counts": {
+    "Tray": 33,
+    "Cover": 10,
+    "Insulators": [
+      3,
+      3,
+      3,
+      3
+    ]
+  },
+  "estimated_seconds": 1908,
+  "estimated_grams": 14.1,
+  "return_code": 0,
+  "plate_warning": "",
+  "sample_xml_sha256": "358c6a8e287a9ad760f00f9f03811d644bb5089648045b3d68e100229d4dd973",
+  "sample": {
+    "layers": 33,
+    "estimated_seconds": 404,
+    "estimated_grams": 0.65,
+    "return_code": 0,
+    "plate_warning": ""
+  }
+}
