@@ -10,6 +10,7 @@ My daughter loves diamond art and asked me to design a sorting tray for her. Tha
 | Project | Description |
 |---|---|
 | [Diamond art tray](diamond-art-tray/README.md) | A sorting tray with 14 valleys, a flat rear shelf, a pouring spout with a tapered stopper, and a sliding lid. |
+| [Sweater LED battery holder](sweater-battery/README.md) | Two CR2032 cells and a slide switch in a screw-closed PETG case. [Build log](sweater-battery/BUILD-LOG.md) and [print pack](sweater-battery/sweater-v2-print-pack.zip). |
 | [Train track](train-track/README.md) | A 200 mm straight with a fit-test coupon, sized from caliper measurements to connect to a lime-green curved toy-train track piece. |
 | [Orbit v5](tourbillon/orbit/README.md) | Rotating tourbillon with a printed spring and clutch. Printable prototype. [PETG first plate](tourbillon/orbit/petg/README.md). [FreeCAD](tourbillon/orbit/Orbit-v5.FCStd), [print pack](tourbillon/orbit/orbit-v5-print-pack.zip) and [rebuild](tourbillon/orbit/BUILD.md). |
 | [Reserve v4](tourbillon/reserve/README.md) | Integrated spring motor, manual pin clutch and 99.75∶1 gear train. [Print pack](tourbillon/reserve/reserve-v4-print-pack.zip) and [rebuild instructions](tourbillon/reserve/BUILD.md). |

@@ -1,0 +1,81 @@
+{
+  "revision": 2,
+  "model_xml_sha256": "551b66b0ce41de29bb8af16539da31a67fbb29b0ba08e3dc3fd939cd26c76b4b",
+  "assembled_mm": [
+    62,
+    34,
+    8.6
+  ],
+  "cell_diameter_mm": 20,
+  "cell_height_mm": 3.2,
+  "cell_type": "CR2032",
+  "switch_body_mm": [
+    8.5,
+    3.55,
+    3.75
+  ],
+  "switch_bay_mm": [
+    9,
+    4.2,
+    4.2
+  ],
+  "switch_slot_mm": 6,
+  "pin_window_mm": 6.8,
+  "sample_xml_sha256": "358c6a8e287a9ad760f00f9f03811d644bb5089648045b3d68e100229d4dd973",
+  "parts": {
+    "Tray": {
+      "watertight": true,
+      "volume_mm3": 8069.504,
+      "dimensions_mm": [
+        62.0,
+        34.0,
+        6.6
+      ]
+    },
+    "Cover": {
+      "watertight": true,
+      "volume_mm3": 4084.522,
+      "dimensions_mm": [
+        62.0,
+        34.0,
+        2.0
+      ]
+    },
+    "Insulator_1": {
+      "watertight": true,
+      "volume_mm3": 143.159,
+      "dimensions_mm": [
+        20.1,
+        20.1,
+        0.6
+      ]
+    },
+    "Insulator_2": {
+      "watertight": true,
+      "volume_mm3": 143.159,
+      "dimensions_mm": [
+        20.1,
+        20.1,
+        0.6
+      ]
+    },
+    "Insulator_3": {
+      "watertight": true,
+      "volume_mm3": 143.159,
+      "dimensions_mm": [
+        20.1,
+        20.1,
+        0.6
+      ]
+    },
+    "Insulator_4": {
+      "watertight": true,
+      "volume_mm3": 143.159,
+      "dimensions_mm": [
+        20.1,
+        20.1,
+        0.6
+      ]
+    }
+  }
+}

@@ -10,9 +10,9 @@ python3 -m venv .venv
 .venv/bin/python -m coverage xml
 ```
 
-Measured on 2026-12-16 with Python 3.14 and coverage.py 7.16.2: **99.4%
+Measured on 2026-12-20 with Python 3.14 and coverage.py 7.16.2: **99.4%
 statement coverage** of `diamond-art-tray/build_tray.py` and
-`train-track/build_track.py` together (677 of 681 statements), with **41 passing
+`train-track/build_track.py` together (677 of 681 statements), with **47 passing
 tests**. The terminal report rounds this to 99%. `.coveragerc` requires at least
 95%; CI measures the same sources and uploads `coverage.xml`.
 Re-run the commands and update this baseline when source or test scope changes.
@@ -34,6 +34,13 @@ Re-run the commands and update this baseline when source or test scope changes.
 
 Generated test artifacts stay in temporary directories that are removed after
 the suite. Tests read the published revision 7 files but do not rewrite them.
+
+Sweater LED battery holder (`tests/test_sweater_holder.py`)
+
+- Check cell and ring clearance, screw alignment, the measured switch body,
+  wire exit and the fit sample against the full tray.
+- Verify the exported models, saved slice hashes and print pack contents.
+  The [build log](sweater-battery/BUILD-LOG.md) records physical feedback.
 
 Train track (`tests/test_train_track.py`):
 
