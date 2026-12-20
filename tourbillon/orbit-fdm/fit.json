@@ -1,0 +1,68 @@
+{
+  "assembly_pairs": 153,
+  "planet_poses": 180,
+  "clutch_poses": 96,
+  "lever_poses": 49,
+  "balance_poses": 49,
+  "unexpected_overlaps": 0,
+  "drive": [
+    {
+      "distance": 110.4,
+      "contact_ratio": 1.6517,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.55000000000001,
+      "contact_ratio": 1.5396,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 110.7,
+      "contact_ratio": 1.4284,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "transfer": [
+    {
+      "distance": 105.6,
+      "contact_ratio": 1.6663,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 105.75,
+      "contact_ratio": 1.5542,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 105.89999999999999,
+      "contact_ratio": 1.4431,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ],
+  "planet": [
+    {
+      "distance": 71.85000000000001,
+      "contact_ratio": 1.5701,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 72.00000000000001,
+      "contact_ratio": 1.458,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    },
+    {
+      "distance": 72.15,
+      "contact_ratio": 1.3473,
+      "positions": 121,
+      "free_pitch_travel_each_side_mm": 0.09
+    }
+  ]
+}

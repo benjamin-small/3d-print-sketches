@@ -1,0 +1,576 @@
+{
+  "revision": "F1",
+  "units": "mm",
+  "physical_print_tested": false,
+  "machine": "Bambu Lab H3C 0.4 nozzle",
+  "process": "0.20mm Standard @BBL H3C",
+  "filament": "Bambu PETG Basic @BBL H3C",
+  "parts": {
+    "Deck": {
+      "size_mm": [
+        238.0,
+        294.0,
+        71.0
+      ],
+      "contact_mm2": 27496.0,
+      "sha256_3mf": "3971dc0b62fdc991d3ac0ceb03301729b9259933c6b20a197c06e8568a09e06b",
+      "slice": {
+        "grams": 132.01,
+        "seconds": 13649,
+        "layers": 355,
+        "min_outer_wall_sections": 2,
+        "infill": "15%",
+        "warning": ""
+      }
+    },
+    "CageInput": {
+      "size_mm": [
+        50.396,
+        50.396,
+        37.0
+      ],
+      "contact_mm2": 1727.7,
+      "sha256_3mf": "13aabb82e5d6a9ee691d52c2ccfe29836ab303c498b93cbcfd6915bf93a2eef0",
+      "slice": {
+        "grams": 17.57,
+        "seconds": 3496,
+        "layers": 185,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Sun": {
+      "size_mm": [
+        126.897,
+        126.897,
+        7.0
+      ],
+      "contact_mm2": 11860.13,
+      "sha256_3mf": "695efd11f8ea88490a3aa728051872cd8b61c06cb8faf3de155b5fda1a148c15",
+      "slice": {
+        "grams": 96.01,
+        "seconds": 7044,
+        "layers": 35,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Transfer": {
+      "size_mm": [
+        165.571,
+        165.571,
+        18.0
+      ],
+      "contact_mm2": 8463.12,
+      "sha256_3mf": "9f5f98dfc0b7e47b1ad59cb33d79a7c27421adf7f1b7c37b3a761bfe86e35024",
+      "slice": {
+        "grams": 83.27,
+        "seconds": 9716,
+        "layers": 90,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Drive": {
+      "size_mm": [
+        184.799,
+        184.799,
+        12.0
+      ],
+      "contact_mm2": 9111.71,
+      "sha256_3mf": "fd0f522b20142917d261837daed6e186e2413fd9a39cfb9c2c5805a7c0ee8465",
+      "slice": {
+        "grams": 79.41,
+        "seconds": 10657,
+        "layers": 60,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Sleeve": {
+      "size_mm": [
+        14.0,
+        13.997,
+        23.0
+      ],
+      "contact_mm2": 70.6,
+      "sha256_3mf": "1b762f97cadb860d7a1b4f933108741c31d411462c33e13ee6d314f6c30b0a44",
+      "slice": {
+        "grams": 1.96,
+        "seconds": 1446,
+        "layers": 115,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "PowerSpring": {
+      "size_mm": [
+        178.521,
+        125.04,
+        16.0
+      ],
+      "contact_mm2": 5086.32,
+      "sha256_3mf": "9492146bc0ee8b83b6546abc5b365a07b729d7fecef2832d31861e8f114750b4",
+      "slice": {
+        "grams": 94.79,
+        "seconds": 9642,
+        "layers": 80,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Clutch": {
+      "size_mm": [
+        10.0,
+        42.0,
+        56.0
+      ],
+      "contact_mm2": 420.0,
+      "sha256_3mf": "da930e03c0fc18eca4306360dd8f47234f5b4d74e9757f5e728073e40de62aaf",
+      "slice": {
+        "grams": 7.53,
+        "seconds": 3569,
+        "layers": 280,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Carrier": {
+      "size_mm": [
+        172.0,
+        109.0,
+        83.0
+      ],
+      "contact_mm2": 6284.4,
+      "sha256_3mf": "0593f21279743f8fdbedadaea5b9bece6724b59fbc781463a381985a7b009e3e",
+      "slice": {
+        "grams": 139.79,
+        "seconds": 13617,
+        "layers": 415,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Planet": {
+      "size_mm": [
+        21.547,
+        21.547,
+        46.6
+      ],
+      "contact_mm2": 273.81,
+      "sha256_3mf": "31d36dec126f58fa108929b88c8042111505ea056d032cb20b8101632261c462",
+      "slice": {
+        "grams": 3.48,
+        "seconds": 1906,
+        "layers": 233,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Retainer": {
+      "size_mm": [
+        10.122,
+        10.599,
+        1.6
+      ],
+      "contact_mm2": 55.3,
+      "sha256_3mf": "44575d77e582ef88155ce099d8d84c5c353c1d8473ef6465ec4b5b1be7a2519b",
+      "slice": {
+        "grams": 0.19,
+        "seconds": 133,
+        "layers": 8,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Collar": {
+      "size_mm": [
+        9.2,
+        9.198,
+        13.4
+      ],
+      "contact_mm2": 35.29,
+      "sha256_3mf": "c4bc1571ca7562077162baa84efc30c7e3feaa47d55916ee62980fd65a2f143f",
+      "slice": {
+        "grams": 0.72,
+        "seconds": 842,
+        "layers": 67,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Escape": {
+      "size_mm": [
+        98.0,
+        98.0,
+        12.0
+      ],
+      "contact_mm2": 4167.88,
+      "sha256_3mf": "c3c2714e4108a9a06619e4bc307bd6ac1094541450e93415d00114840fcf8b7d",
+      "slice": {
+        "grams": 30.54,
+        "seconds": 3583,
+        "layers": 60,
+        "min_outer_wall_sections": 6,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Lever": {
+      "size_mm": [
+        71.494,
+        56.029,
+        16.0
+      ],
+      "contact_mm2": 817.7,
+      "sha256_3mf": "9f8c6fbf2ebeed2cfa582b3a64934ceaf14e5d9df0047830fa2905a111a94660",
+      "slice": {
+        "grams": 7.94,
+        "seconds": 1351,
+        "layers": 80,
+        "min_outer_wall_sections": 2,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Balance": {
+      "size_mm": [
+        119.996,
+        119.964,
+        18.0
+      ],
+      "contact_mm2": 4641.61,
+      "sha256_3mf": "3e70c952f9deac288df358ac60efcda6382630df3e9007f7debe4e4d41c99cf3",
+      "slice": {
+        "grams": 48.01,
+        "seconds": 5096,
+        "layers": 90,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Impulse": {
+      "size_mm": [
+        6.0,
+        5.999,
+        22.6
+      ],
+      "contact_mm2": 28.27,
+      "sha256_3mf": "fed6b007849ccae2a57b28bfc4ce4a47f5f484fbe09cc6c69909d41a4514233f",
+      "slice": {
+        "grams": 0.44,
+        "seconds": 455,
+        "layers": 113,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "TimingSpring": {
+      "size_mm": [
+        114.16,
+        84.32,
+        3.0
+      ],
+      "contact_mm2": 1837.3,
+      "sha256_3mf": "35207f45e2d871c2ae2f36c7e7af67c1bcbdb506318dcc146ec24e1685c9660c",
+      "slice": {
+        "grams": 6.49,
+        "seconds": 1048,
+        "layers": 15,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Crown": {
+      "size_mm": [
+        169.999,
+        185.994,
+        5.0
+      ],
+      "contact_mm2": 5144.24,
+      "sha256_3mf": "fa56b73fe808bf8d4e93014fa1498ccccd29fe1e1dd9f77da4578795e0b9e4f2",
+      "slice": {
+        "grams": 30.19,
+        "seconds": 3114,
+        "layers": 25,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    }
+  },
+  "first_plate": {
+    "size_mm": [
+      115.122,
+      124.0,
+      46.6
+    ],
+    "sha256_3mf": "fe0c50ea29d22e2efba1fbc184645251f47346f30e98f985105687e0b93ff5a9",
+    "positions_mm": {
+      "Bridge": [
+        [
+          0.0,
+          0.0,
+          0.0
+        ],
+        [
+          56.0,
+          18.0,
+          34.0
+        ]
+      ],
+      "Planet": [
+        [
+          62.0,
+          0.0,
+          0.0
+        ],
+        [
+          83.547,
+          21.547,
+          46.6
+        ]
+      ],
+      "Collar": [
+        [
+          90.0,
+          0.0,
+          0.0
+        ],
+        [
+          99.2,
+          9.198,
+          13.4
+        ]
+      ],
+      "Retainer": [
+        [
+          105.0,
+          0.0,
+          0.0
+        ],
+        [
+          115.122,
+          10.599,
+          1.6
+        ]
+      ],
+      "Spare": [
+        [
+          105.0,
+          16.0,
+          0.0
+        ],
+        [
+          115.122,
+          26.599,
+          1.6
+        ]
+      ],
+      "Pointer": [
+        [
+          0.0,
+          24.0,
+          0.0
+        ],
+        [
+          42.0,
+          39.0,
+          6.0
+        ]
+      ],
+      "Posts": [
+        [
+          0.0,
+          45.0,
+          0.0
+        ],
+        [
+          64.0,
+          61.0,
+          16.0
+        ]
+      ],
+      "1 notch": [
+        [
+          0.0,
+          66.0,
+          0.0
+        ],
+        [
+          64.0,
+          82.0,
+          9.0
+        ]
+      ],
+      "2 notch": [
+        [
+          0.0,
+          87.0,
+          0.0
+        ],
+        [
+          64.0,
+          103.0,
+          9.0
+        ]
+      ],
+      "3 notch": [
+        [
+          0.0,
+          108.0,
+          0.0
+        ],
+        [
+          64.0,
+          124.0,
+          9.0
+        ]
+      ],
+      "2.8 pin 1": [
+        [
+          76.0,
+          48.0,
+          0.0
+        ],
+        [
+          84.887,
+          57.0,
+          12.6
+        ]
+      ],
+      "2.8 pin 2": [
+        [
+          93.0,
+          48.0,
+          0.0
+        ],
+        [
+          101.887,
+          57.0,
+          12.6
+        ]
+      ],
+      "2.9 pin 1": [
+        [
+          76.0,
+          64.0,
+          0.0
+        ],
+        [
+          84.773,
+          73.0,
+          12.6
+        ]
+      ],
+      "2.9 pin 2": [
+        [
+          93.0,
+          64.0,
+          0.0
+        ],
+        [
+          101.773,
+          73.0,
+          12.6
+        ]
+      ],
+      "3.0 pin 1": [
+        [
+          76.0,
+          80.0,
+          0.0
+        ],
+        [
+          84.887,
+          89.0,
+          12.6
+        ]
+      ],
+      "3.0 pin 2": [
+        [
+          93.0,
+          80.0,
+          0.0
+        ],
+        [
+          101.887,
+          89.0,
+          12.6
+        ]
+      ]
+    },
+    "slice": {
+      "grams": 62.57,
+      "seconds": 8723,
+      "layers": 233,
+      "min_outer_wall_sections": 1,
+      "infill": "95%",
+      "warning": ""
+    }
+  },
+  "subsets": {
+    "Gear-pins": {
+      "sha256_3mf": "ff05177c2eb7358f3534127e48c487711e2259506c8dd9389ad817f7c930161c",
+      "size_mm": [
+        25.887,
+        41.0,
+        12.6
+      ],
+      "slice": {
+        "grams": 1.25,
+        "seconds": 777,
+        "layers": 63,
+        "min_outer_wall_sections": 5,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Pivot-stand": {
+      "sha256_3mf": "2f5e41749a689cfe1072b02b2c1a3f9b3eb98be726d714a50e5b008b61fd0971",
+      "size_mm": [
+        115.122,
+        39.0,
+        46.6
+      ],
+      "slice": {
+        "grams": 29.0,
+        "seconds": 4147,
+        "layers": 233,
+        "min_outer_wall_sections": 1,
+        "infill": "95%",
+        "warning": ""
+      }
+    },
+    "Clearances": {
+      "sha256_3mf": "3021f684765726e625549d71e05aa83f55300217ac4393b82ee63e7d8d61a0ab",
+      "size_mm": [
+        64.0,
+        79.0,
+        16.0
+      ],
+      "slice": {
+        "grams": 32.4,
+        "seconds": 4522,
+        "layers": 80,
+        "min_outer_wall_sections": 4,
+        "infill": "95%",
+        "warning": ""
+      }
+    }
+  }
+}
